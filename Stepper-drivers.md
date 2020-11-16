@@ -1,0 +1,1 @@
+You can use any A4988 style drivers. Best to practice with the cheap ones as they are easy to destroy, but I’d recommend upgrading to Trinamic drivers which are much quieter.
