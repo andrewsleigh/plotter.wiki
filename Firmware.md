@@ -1,0 +1,1 @@
+This plotter uses a custom version of Grbl with support added for the servo motor that controls pen up and pen down
